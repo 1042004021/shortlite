@@ -1,0 +1,219 @@
+﻿path,module,http_method,verification,query_parameter_candidates,notes,code_locations,method_confidence
+/api/activity/config/index,activity,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/MainActivity.smali:1666,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/activity/temp/list,activity,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/MainActivity.smali:1757,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/adultgame/buyGame,adultgame,POST,仅静态发现，未实测,,,smali2/x3/k.smali:98; smali1/com/androidx/lv/base/http/callback/a.smali:1096,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/adultgame/gameDetail,adultgame,GET,仅静态发现，未实测,id,,smali2/com/grass/cstore/ui/home/GameListActivity.smali:301,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/adultgame/getBuyGameRecord,adultgame,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/mine/fragment/MineBuyGameFragment.smali:430,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/adultgame/getCollectionGames,adultgame,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/home/GameFragment.smali:1072,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/adultgame/getGameList,adultgame,GET,仅静态发现，未实测,page;pageSize;type,,smali2/com/grass/cstore/ui/home/GameOtherFragment.smali:425,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/appeal,aibox,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:475,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/aibox/createAiBoxOrder,aibox,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1064; smali2/com/grass/cstore/dialog/GoldPayBottomDialog.smali:648,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/customizeStencil,aibox,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1164,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/aibox/delAiRecord,aibox,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:559,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/aibox/delOneAiRecord,aibox,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:587,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/aibox/entranceConfig,aibox,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:2424,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/getAiRcRecordV2,aibox,GET,仅静态发现，未实测,page;pageSize;status;type,,smali2/com/grass/cstore/ui/aiclothes/AiHistoryPicFragment.smali:1105,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/getAiRecord,aibox,待追踪,仅静态发现，未实测,page;pageSize;status;type,,smali1/com/androidx/lv/base/http/a.smali:643,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/aibox/getAllStencil,aibox,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/aiclothes/AIVideoFragment.smali:1788; smali2/com/grass/cstore/ui/aiclothes/AIChangeFaceFragment.smali:531,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/new/createAiBoxOrder,aibox,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1080; smali2/com/grass/cstore/dialog/GoldPayBottomDialog.smali:602,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aibox/new/customizeStencil,aibox,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1180; smali2/com/grass/cstore/ui/aiclothes/CustomeChangeFaceFragment.smali:150,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/aiboxNew/getJumpLink,aiboxNew,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:2528,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/all/ad/click/report,all,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/service/AdClickService.smali:129,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/all/ad/place/list,all,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:2092,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/all/ad/station/list,all,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:1019,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/bloggerAttention/attention,bloggerAttention,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:948; smali1/com/androidx/lv/base/http/a.smali:615,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/bloggerAttention/attention/cancel,bloggerAttention,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:645; smali1/com/androidx/lv/base/http/a.smali:503,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/bloggerAttention/attentionBloggers,bloggerAttention,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/mine/MineAttentionActivity.smali:571,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/bloggerAttention/fans,bloggerAttention,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/mine/MyFansActivity.smali:571,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/business/cooperation/list,business,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/mine/TeamworkActivity.smali:74,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatMessage/list,chatMessage,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:775,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatMessage/send,chatMessage,POST,仅静态发现，未实测,,,smali2/p3/e.smali:1674; smali1/androidx/activity/result/a.smali:270,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/ann/List,chatRoom,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:1247,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/create,chatRoom,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/CreateChatActivity$a.smali:122,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/disband,chatRoom,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:167,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/exit,chatRoom,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:135,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/getGold,chatRoom,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/CreateChatActivity.smali:304,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/hotList,chatRoom,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/PopularChatroomsFragment.smali:225,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/isJoin,chatRoom,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:1338,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/join,chatRoom,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali:192,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/chatRoom/list,chatRoom,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/chatrooms/ChatListFragment.smali:517,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/chapterInfo,comics,GET,仅静态发现，未实测,chapterId,,smali2/com/grass/cstore/ui/comic/x.smali:64,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/findList,comics,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comic/ComicCategoryFragment.smali:457,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/getBrowseRecord,comics,GET,仅静态发现，未实测,page,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:1740,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/getRec,comics,GET,仅静态发现，未实测,page;pageSize;random,,smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali:779,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/info,comics,GET / POST,仅静态发现，未实测,comicsId,,smali2/com/grass/cstore/ui/comic/ComicReaderViewModel.smali:315; smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali:206,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/base/tran/pur/comics,comics,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comic/ComicReaderViewModel.smali:1025,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/book/list,comics,GET,仅静态发现，未实测,page,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:1793,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/book/submit,comics,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:1296; smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali:715,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/comment/comment/saveLike,comics,POST,仅静态发现，未实测,,,smali2/s3/d.smali:334,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/comment/comment/unLike,comics,POST,仅静态发现，未实测,,,smali2/s3/d.smali:489,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/comment/commentList,comics,待追踪,仅静态发现，未实测,comicsId;page;pageSize;parentId,,smali1/com/androidx/lv/base/http/a.smali:1382,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/comics/comment/saveComment,comics,POST,仅静态发现，未实测,,,smali2/s3/a.smali:909; smali1/com/androidx/lv/base/http/callback/a.smali:874,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/like/list,comics,GET,仅静态发现，未实测,page,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:1687,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/like/submit,comics,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:949; smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali:403,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/other/classList,comics,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comic/g0.smali:207,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/purchased/list,comics,GET,仅静态发现，未实测,page,,smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali:1621,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/station/banner,comics,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali:474,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/station/getComicsStations,comics,GET,仅静态发现，未实测,channelId,,smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali:606,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/comics/station/getStationComicsMore,comics,GET,仅静态发现，未实测,orderType;page;pageSize;stationId,,smali2/com/grass/cstore/ui/comic/ComicStationMoreActivity.smali:460,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/comment/saveLike,community,POST,仅静态发现，未实测,,,smali2/s3/d.smali:24,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/comment/unLike,community,POST,仅静态发现，未实测,,,smali2/s3/d.smali:179,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/commentList,community,待追踪,仅静态发现，未实测,dynamicId;page;pageSize;parentId,,smali1/com/androidx/lv/base/http/a.smali:1270,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/community/dynamic/dynamicInfo,community,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/PostDetailActivity.smali:1501,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/getTopics,community,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali:810; smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali:579,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/hotPosts,community,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali:2298,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/like,community,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:911; smali1/androidx/activity/result/b.smali:394; smali2/com/grass/cstore/dialog/a.smali:1147,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/list,community,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali:2348,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/person/likelist,community,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali:2096; smali2/com/grass/cstore/ui/home/MineFragment.smali:3610,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/person/list,community,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:1606,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/community/dynamic/release,community,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1132; smali2/com/grass/cstore/ui/community/ReleaseTopicActivity.smali:100,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/saveComment,community,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:810; smali2/com/grass/cstore/ui/comment/CommentModel.smali:210; smali2/com/grass/cstore/ui/comment/CommentModel.smali:391,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/unLike,community,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:693; smali1/androidx/activity/result/b.smali:369; smali2/com/grass/cstore/dialog/a.smali:1122,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/dynamic/userFavorite,community,GET,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1004; smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali:635,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/push/comment/saveLike,community,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comment/a.smali:225,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/push/comment/unLike,community,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/comment/a.smali:583,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/push/commentList,community,待追踪,仅静态发现，未实测,page;pageSize;parentId;pushId,,smali1/com/androidx/lv/base/http/a.smali:1438,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/community/push/saveComment,community,POST,仅静态发现，未实测,,,smali2/s3/a.smali:556; smali1/com/androidx/lv/base/http/callback/a.smali:858,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/seek/comment/saveLike,community,POST,仅静态发现，未实测,,,smali2/s3/d.smali:644,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/seek/comment/unLike,community,POST,仅静态发现，未实测,,,smali2/s3/d.smali:799,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/community/seek/commentList,community,待追踪,仅静态发现，未实测,page;pageSize;parentId;seekId,,smali1/com/androidx/lv/base/http/a.smali:1494,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/community/seek/saveComment,community,POST,仅静态发现，未实测,,,smali2/s3/a.smali:195; smali1/com/androidx/lv/base/http/callback/a.smali:842,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/coterie/coterieListByCoterId,coterie,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali:2265,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/coterie/hotRankList,coterie,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/MainActivity.smali:2718,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/coterie/join,coterie,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/adapter/a.smali:1290,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/coterie/list,coterie,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:82,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/coterie/quit,coterie,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/adapter/a.smali:1129,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/coterie/search,coterie,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/dialog/TopicDialog.smali:570,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/customer/new/sign,customer,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/mine/OnlineServiceActivity.smali:313,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/dataReport/batch,dataReport,待追踪,仅静态发现，未实测,,,smali1/com/androidLib/eventreporter/c.smali:2172,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/domain/generateDomainNum,domain,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/viewmodel/ChooseLineModel$generateDomainNum$1.smali:180,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/eventTracking/batchReport.json,eventTracking,待追踪,仅静态发现，未实测,appId,,smali1/a/b.smali:3883; smali1/a/b.smali:3899,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/fiction/base/chapterInfo,fiction,GET,仅静态发现，未实测,chapterId;fictionId,,smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali:1507,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/base/findList,fiction,POST,仅静态发现，未实测,,,smali3/kotlin/reflect/p.smali:3578,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/base/info,fiction,GET / POST,仅静态发现，未实测,fictionId,,smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali:198; smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali:176,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/book/list,fiction,GET,仅静态发现，未实测,page,,smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali:1998,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/book/submit,fiction,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali:1198; smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali:770,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/buy/list,fiction,GET,仅静态发现，未实测,lastId,,smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali:2167,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/buy/submit,fiction,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali:727,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/like/list,fiction,GET,仅静态发现，未实测,lastId,,smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali:2336,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/like/submit,fiction,GET / POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali:1496; smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali:462,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/other/classList,fiction,GET,仅静态发现，未实测,fictionType,,smali3/kotlin/reflect/p.smali:3465,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/station/banner,fiction,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali:801,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/station/changeStationFiction,fiction,GET,仅静态发现，未实测,lastId;pageSize;stationId,,smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali:356,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/station/getFictionStation,fiction,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali:933,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/fiction/station/getStationFictionMore,fiction,GET,仅静态发现，未实测,lastId;pageSize;stationId,,smali2/com/grass/cstore/ui/novel/NovelStationMoreActivity.smali:546,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/classify/list,gossip,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonFragment.smali:156,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/commentList,gossip,待追踪,仅静态发现，未实测,gossipId;page;pageSize;parentId,,smali1/com/androidx/lv/base/http/a.smali:1326,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/gossip/favorite,gossip,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:988; smali1/a0/c.smali:740,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/gossipInfo,gossip,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali:2477,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/list,gossip,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali:550,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/saveComment,gossip,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:826; smali2/com/grass/cstore/ui/comment/CommentModel.smali:589; smali2/com/grass/cstore/ui/comment/CommentModel.smali:770,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/gossip/unFavorite,gossip,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:709; smali1/a0/c.smali:715,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/hot/search/popularComic,hot,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/comic/g0.smali:325,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/information/user/notice,information,GET,仅静态发现，未实测,informationType;page;pageSize,,smali1/com/androidx/lv/base/http/a.smali:297; smali2/com/grass/cstore/model/MessageViewModel.smali:97,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/live/auth/material,live,GET,仅静态发现，未实测,,,smali2/k3/a.smali:390,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/m3u8/decode/authPath,m3u8,待追踪,仅静态发现，未实测,auth_key;hevc;path,,smali1/com/androidx/lv/base/http/a.smali:874,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/m3u8/decode/by/id,m3u8,待追踪,仅静态发现，未实测,videoId,,smali1/com/androidx/lv/base/http/a.smali:1643,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/m3u8/enc/key,m3u8,待追踪,仅静态发现，未实测,,,smali2/com/lv/downloadvideo/M3U8DownloadTask.smali:177,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/m3u8/player/referer,m3u8,GET,实测返回媒体来源配置,,,smali2/com/grass/cstore/ui/SplashActivity.smali:3540,known call chain
+/api/meet/user/dtl,meet,GET,仅静态发现，未实测,meetUserId,,smali2/com/grass/cstore/ui/community/HookUpDetailActivity.smali:505,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/meet/user/list,meet,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/HookUpFragment.smali:820,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/meet/user/unlock,meet,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1112,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/news/customer/sign/tourists,news,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/home/OnlineServiceChannelActivity.smali:364,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/news/sourceHtml,news,GET,仅静态发现，未实测,source,,smali2/com/grass/cstore/ui/eatmelon/CommonQuestionActivity.smali:318; smali2/com/grass/cstore/ui/eatmelon/ShareHlActivity.smali:212,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/portray/getFreePicture,portray,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/entertainment/PhotoMoreActivity.smali:571,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/portray/getFreeSix,portray,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/entertainment/PhotoFragment.smali:699,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/portray/getPictureDetailById,portray,GET,仅静态发现，未实测,portrayPicId,,smali2/com/grass/cstore/ui/entertainment/PhotoDetailsActivity.smali:235,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/portray/getPictureList,portray,GET,仅静态发现，未实测,page;pageSize,,smali2/com/grass/cstore/ui/entertainment/PhotoFragment.smali:918,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/pur/video/down,pur,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1048; smali1/com/androidx/lv/base/http/a.smali:54,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/rech/list,rech,GET,仅静态发现，未实测,page;pageSize;rechType,,smali2/com/grass/cstore/ui/mine/BuyHistoryActivity.smali:636,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/rech/sumbit,rech,POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1024; smali2/com/grass/cstore/model/VipCenterViewModel.smali:206,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/region/regionList,region,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/viewmodel/CitySelectModel.smali:51,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/search/guessSearch,search,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/search/SearchOtherActivity.smali:654,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/search/hotSearchRank,search,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/search/SearchOtherActivity.smali:563,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/search/hotSearchRankMore,search,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/search/SearchRankActivity.smali:376,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/search/keyWord,search,待追踪,仅静态发现，未实测,loadType;page;pageSize;searchType;searchWord;shortDrama,,smali1/com/androidx/lv/base/http/callback/a.smali:746; smali1/com/androidx/lv/base/http/a.smali:1047; smali1/com/androidx/lv/base/http/a.smali:1117; smali1/com/androidx/lv/base/http/a.smali:1173,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/sports/live/play,sports,POST,仅静态发现，未实测,,,smali2/com/grass/mh/ui/live/b.smali:187,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sports/live/search,sports,POST,仅静态发现，未实测,,,smali2/com/grass/mh/ui/live/FootBallActivity.smali:126; smali2/com/grass/cstore/ui/home/MineFragment.smali:3022,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/ann,sys,GET,仅静态发现，未实测,,,smali1/com/androidx/lv/base/model/VersionUpdateModel.smali:647; smali2/com/grass/cstore/ui/community/fragment/SquareFragment.smali:1127,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/check/version/,sys,POST,仅静态发现，未实测,,动态路径前缀；后续片段需查看原方法，不能当作完整 URL,smali1/com/androidx/lv/base/model/VersionUpdateModel.smali:336,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/get/city,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:3383,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/get/downloadNum,sys,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:792,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/sys/getDynamicDomain,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/home/welfare/WelfareFragment.smali:226; smali2/com/grass/cstore/ui/home/change/HomeFragment.smali:492,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/getMenuSwitch,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:2312,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/getRecentAddress,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali:1109; smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali:337,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/group/list,sys,GET,仅静态发现，未实测,type,,smali2/com/grass/cstore/ui/mine/AddGroupActivity.smali:208; smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali:1200; smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali:424,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/groupAndDomain,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonFragment.smali:247,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/live,sys,GET,实测 HTTP 200；线路探活,,,smali2/p3/o.smali:32; smali2/com/grass/cstore/viewmodel/ChooseLineModel$checkLineStatus$3$1.smali:213,known call chain
+/api/sys/look/report,sys,POST,仅静态发现，未实测,,,smali1/androidx/camera/core/z.smali:676; smali2/com/grass/cstore/player/BrushPostVideoPlayer.smali:169,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/partner/click/report,sys,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/dialog/j.smali:122,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/partner/list,sys,GET,仅静态发现，未实测,stationId,,smali2/com/grass/cstore/ui/home/HomeOtherFragment01.smali:455,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/sys/sdk-config,sys,待追踪,仅静态发现，未实测,,,smali1/com/androidLib/eventreporter/c.smali:4418,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/sys/siteDomain,sys,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali:246,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/tran/view/list,tran,GET,仅静态发现，未实测,currencyType;page;pageSize;rechType,,smali2/com/grass/cstore/ui/mine/BuyHistoryActivity.smali:575,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/acc/list,user,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:250,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/user/account/login,user,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/mine/LoginActivity$d.smali:236,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/base/info,user,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:278,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/user/meet/userUnLockList,user,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/community/fragment/HookUpFragment.smali:794,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/modify/info,user,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/model/EditUserModel.smali:120,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/register,user,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/mine/LoginActivity$c.smali:248,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/shared/link,user,GET,仅静态发现，未实测,videoId,,smali1/com/androidx/lv/base/http/callback/a.smali:770; smali1/com/androidx/lv/base/http/a.smali:127; smali1/com/androidx/lv/base/http/a.smali:162; smali2/com/grass/cstore/dialog/IdentifyCardDialog2.smali:231,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/traveler/scan,user,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/mine/AccountCredentialsActivity.smali:481,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/user/traveler/{seed}/login,user,POST,实测游客会话建立成功,,由 seed 与 /login 拼接,smali1/com/androidx/lv/base/http/a.smali:203,known call chain
+/api/user/vip/card/list,user,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/model/VipCenterViewModel.smali:104,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/v1,v1,待追踪,仅静态发现，未实测,,,smali2/com/zb/live/core/runtime/e.smali:257; smali2/com/zb/live/core/auth/AuthManager$userClient$3$1.smali:107; smali2/com/zb/live/core/auth/AuthManager$userClient$1.smali:102,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/auth/code/login,v1,待追踪,仅静态发现，未实测,,,smali2/com/zb/live/core/auth/AuthManager.smali:2377,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/client/domains,v1,待追踪,仅静态发现，未实测,,,smali2/com/zb/live/core/client/DomainDiscovery.smali:1252,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/discover/feed,v1,待追踪,仅静态发现，未实测,,,smali1/com/flurry/sdk/q0.smali:8454,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/follow/recommend,v1,待追踪,仅静态发现，未实测,,,smali1/com/flurry/sdk/q0.smali:3080,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/following,v1,待追踪,仅静态发现，未实测,,,smali1/com/flurry/sdk/q0.smali:3541,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/im/token,v1,待追踪,仅静态发现，未实测,,,smali2/com/zb/live/core/auth/AuthManager.smali:1306,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/live/backpack/use,v1,待追踪,仅静态发现，未实测,,,smali1/a/b.smali:4550,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/recommend,v1,待追踪,仅静态发现，未实测,,,smali1/com/flurry/sdk/q0.smali:4231,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/rooms/,v1,待追踪,仅静态发现，未实测,,动态路径前缀；后续片段需查看原方法，不能当作完整 URL,smali1/com/flurry/sdk/q0.smali:4721; smali2/com/zb/live/sdk/container/LiveRoomCoordinator.smali:1402,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/track/batch,v1,待追踪,仅静态发现，未实测,,,smali2/com/grass/cstore/track/core/EventUploader.smali:943; smali2/com/grass/cstore/track/core/EventUploader.smali:2462; smali2/com/grass/cstore/track/Tracker.smali:510,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v1/wallet/balance,v1,待追踪,仅静态发现，未实测,,,smali2/com/zb/live/core/auth/AuthManager.smali:1999,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/v2/m3u8/play,v2,GET,实测 M3U8 HTTP 200，媒体样本读取成功；新安卓 App 用户反馈可正常播放,nonce;token;ts,,smali1/com/androidx/lv/base/utils/m.smali:603,known call chain
+/api/v2/m3u8/play/signKey,v2,GET,实测取得正常游客播放密钥,,,smali1/com/androidx/lv/base/utils/n.smali:889,known call chain
+/api/v2/m3u8/play/time,v2,GET,实测取得播放时间同步数据,,,smali1/com/androidx/lv/base/utils/n$a.smali:380,known call chain
+/api/video/addStatisticsTimes,video,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/a.smali:447,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/addVideo,video,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:1148,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/allCommentList,video,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/player/tiktok/a.smali:236,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/can/watch,video,GET,实测某条视频 canWatch=true,videoId,,smali2/com/grass/cstore/player/BrushVideoPlayer.smali:1390; smali2/com/grass/cstore/player/tiktok/TikTokPlayer.smali:1187,known call chain
+/api/video/cancelLike,video,GET / POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:677; smali2/com/grass/cstore/viewmodel/BloggerVideoModel.smali:178; smali2/com/grass/cstore/ui/video/VideoPlayActivity.smali:6348,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/cancelVideoFavorite,video,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:661,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/cdn/cdnList,video,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/utils/CdnLineLoader.smali:91,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/cdn/refresh,video,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/utils/o0.smali:606,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/cdn/reportError,video,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/utils/o0.smali:95,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/classifyList,video,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/video/VideoFragment.smali:102,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/comment/saveLike,video,POST,仅静态发现，未实测,,,smali2/s3/d.smali:954,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/comment/unLike,video,POST,仅静态发现，未实测,,,smali2/s3/d.smali:1109,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/commentList,video,待追踪,仅静态发现，未实测,page;pageSize;parentId;videoId,,smali1/com/androidx/lv/base/http/a.smali:1550,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/favoriteVideo,video,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:972,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/getByPeriod,video,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/video/ShortVideoMoreActivity.smali:222,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/getHotRankVideo,video,GET,仅静态发现，未实测,page;pageSize;type,,smali2/com/grass/cstore/ui/video/ChannelMoreFragment.smali:485,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/getShortVideoById,video,GET,静态确认短视频详情 GET；未独立实测,videoId,,smali2/com/grass/cstore/ui/video/ShortVideoOneActivity.smali:2292; smali2/com/grass/cstore/ui/mine/MyCommentActivity.smali:399,known call chain
+/api/video/getVideoById,video,待追踪,仅静态发现，未实测,videoId,,smali1/com/androidx/lv/base/http/a.smali:409,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/getVideoList,video,待追踪,仅静态发现，未实测,classifyId;page;pageSize;sortType,,smali1/com/androidx/lv/base/http/a.smali:736,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/getZoneListByClassifyId,video,GET,仅静态发现，未实测,classifyId,,smali2/com/grass/cstore/ui/video/VideoChildFragment.smali:701,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/guessLike,video,GET,仅静态发现，未实测,videoId,,smali2/com/grass/cstore/ui/video/VideoPlayerModel.smali:164,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/like,video,GET / POST,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:895; smali2/com/grass/cstore/viewmodel/BloggerVideoModel.smali:477; smali2/com/grass/cstore/ui/video/VideoPlayActivity.smali:6551,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/likeList,video,GET,仅静态发现，未实测,page;pageSize;videoMark,,smali1/com/androidx/lv/base/http/a.smali:833; smali2/com/grass/cstore/ui/mine/fragment/MineLikeVideoFragment.smali:788,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/list,video,GET,实测 loadType=3 返回 15 项；loadType=1 缺少城市时返回400,cityName;loadType;page;pageSize,,smali2/com/grass/cstore/ui/video/ShortVideoHotFragment.smali:3906; smali2/com/grass/cstore/ui/video/ShortFindListFragment.smali:434,known call chain
+/api/video/queryPersonVideoByType,video,待追踪,仅静态发现，未实测,page;pageSize;userId;videoMark,,smali1/com/androidx/lv/base/http/a.smali:963,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/queryVideoByTag,video,GET,仅静态发现，未实测,page;pageSize;tagTitle,,smali2/com/grass/cstore/ui/video/VideoTagActivity.smali:731,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/queryVideoByZone,video,GET,仅静态发现，未实测,page;pageSize;sortType;zoneId,,smali2/com/grass/cstore/ui/video/ZoneVideoChildFragment.smali:462,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/saveComment,video,待追踪,仅静态发现，未实测,,,smali1/com/androidx/lv/base/http/callback/a.smali:794; smali1/com/androidx/lv/base/http/a.smali:531,URL helper 或未找到直接请求；不猜测 HTTP 方法
+/api/video/shortClassifyList,video,GET,实测返回 6 项分类,,,smali2/com/grass/cstore/ui/video/ShortFindMainFragment.smali:265,known call chain
+/api/video/station/list,video,GET,仅静态发现，未实测,classifyId;page;pageSize,,smali2/com/grass/cstore/ui/video/VideoRecommendFragment.smali:492,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/video/station/queryVideoMore,video,GET,仅静态发现，未实测,page;pageSize;stationId,,smali2/com/grass/cstore/ui/video/VideoStationMoreActivity.smali:407,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/checkinList,welfare,GET,仅静态发现，未实测,,,smali2/z3/b.smali:1123; smali2/z3/h.smali:169,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/doCheckin,welfare,POST,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/reader/a.smali:463,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/exchange,welfare,POST,仅静态发现，未实测,,,smali2/c4/t.smali:125,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/exchangeRecordPage,welfare,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/home/welfare/ExchangeRecordActivity.smali:908,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/pointRecordPage,welfare,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/home/welfare/PointRecordActivity.smali:363,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/prizeList,welfare,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/video/SignActivity.smali:139,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/receiveReward,welfare,POST,仅静态发现，未实测,,,smali2/z3/m.smali:211,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/welfare/taskList,welfare,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/video/SignActivity.smali:262,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/xbjc/getJumpLink,xbjc,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/SplashActivity.smali:2688,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义
+/api/yearWeekRange/list,yearWeekRange,GET,仅静态发现，未实测,,,smali2/com/grass/cstore/ui/video/ShortVideoMoreActivity.smali:725,候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义

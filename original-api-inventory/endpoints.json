@@ -1,0 +1,5947 @@
+{
+  "metadata": {
+    "apk_name": "蜜桃短剧",
+    "apk_version": "1.4.9",
+    "apk_sha256": "352c54df2ce4443faa43e682016aada1bdc4b37beab8982fa2c19e83fd332f74",
+    "extracted": "2026-11-19",
+    "scope": "三个恢复 DEX 中含 /api/ 的 const-string；不包含运行时生成但无静态字面量的接口或 WebView JS、native 库中的全部接口；不是完整服务端文档",
+    "count": 218,
+    "secrets_included": false
+  },
+  "endpoints": [
+    {
+      "path": "/api/activity/config/index",
+      "module": "activity",
+      "literal_fragments": [
+        "/api/activity/config/index"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/MainActivity.smali",
+          "line": 1666,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/activity/temp/list",
+      "module": "activity",
+      "literal_fragments": [
+        "/api/activity/temp/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/MainActivity.smali",
+          "line": 1757,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/adultgame/buyGame",
+      "module": "adultgame",
+      "literal_fragments": [
+        "/api/adultgame/buyGame"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/x3/k.smali",
+          "line": 98,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1096,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/adultgame/gameDetail",
+      "module": "adultgame",
+      "literal_fragments": [
+        "/api/adultgame/gameDetail?id="
+      ],
+      "query_parameter_candidates": [
+        "id"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/GameListActivity.smali",
+          "line": 301,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/adultgame/getBuyGameRecord",
+      "module": "adultgame",
+      "literal_fragments": [
+        "/api/adultgame/getBuyGameRecord?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/fragment/MineBuyGameFragment.smali",
+          "line": 430,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/adultgame/getCollectionGames",
+      "module": "adultgame",
+      "literal_fragments": [
+        "/api/adultgame/getCollectionGames"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/GameFragment.smali",
+          "line": 1072,
+          "method": "public final onResume()V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/adultgame/getGameList",
+      "module": "adultgame",
+      "literal_fragments": [
+        "/api/adultgame/getGameList?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "type"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/GameOtherFragment.smali",
+          "line": 425,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/appeal",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/appeal"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 475,
+          "method": "public final b()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/createAiBoxOrder",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/createAiBoxOrder"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1064,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/dialog/GoldPayBottomDialog.smali",
+          "line": 648,
+          "method": "private sendFile()V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/customizeStencil",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/customizeStencil"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1164,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/delAiRecord",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/delAiRecord"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 559,
+          "method": "public final e()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/delOneAiRecord",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/delOneAiRecord"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 587,
+          "method": "public final f()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/entranceConfig",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/entranceConfig"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 2424,
+          "method": "public final u(Lcom/androidx/lv/base/bean/UserInfo;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/getAiRcRecordV2",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/getAiRcRecordV2?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "status",
+        "type"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/aiclothes/AiHistoryPicFragment.smali",
+          "line": 1105,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/getAiRecord",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/getAiRecord?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "status",
+        "type"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 643,
+          "method": "public final h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/getAllStencil",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/getAllStencil"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/aiclothes/AIVideoFragment.smali",
+          "line": 1788,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/aiclothes/AIChangeFaceFragment.smali",
+          "line": 531,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/new/createAiBoxOrder",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/new/createAiBoxOrder"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1080,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/dialog/GoldPayBottomDialog.smali",
+          "line": 602,
+          "method": "private sendFile()V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aibox/new/customizeStencil",
+      "module": "aibox",
+      "literal_fragments": [
+        "/api/aibox/new/customizeStencil"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1180,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/aiclothes/CustomeChangeFaceFragment.smali",
+          "line": 150,
+          "method": "public static r(Lcom/grass/cstore/ui/aiclothes/CustomeChangeFaceFragment;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/aiboxNew/getJumpLink",
+      "module": "aiboxNew",
+      "literal_fragments": [
+        "/api/aiboxNew/getJumpLink"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 2528,
+          "method": "public final u(Lcom/androidx/lv/base/bean/UserInfo;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/all/ad/click/report",
+      "module": "all",
+      "literal_fragments": [
+        "/api/all/ad/click/report"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/service/AdClickService.smali",
+          "line": 129,
+          "method": "public final onHandleIntent(Landroid/content/Intent;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/all/ad/place/list",
+      "module": "all",
+      "literal_fragments": [
+        "/api/all/ad/place/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 2092,
+          "method": "public final t()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/all/ad/station/list",
+      "module": "all",
+      "literal_fragments": [
+        "/api/all/ad/station/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1019,
+          "method": "public final o()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/bloggerAttention/attention",
+      "module": "bloggerAttention",
+      "literal_fragments": [
+        "/api/bloggerAttention/attention"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 948,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 615,
+          "method": "public final g()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/bloggerAttention/attention/cancel",
+      "module": "bloggerAttention",
+      "literal_fragments": [
+        "/api/bloggerAttention/attention/cancel"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 645,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 503,
+          "method": "public final c()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/bloggerAttention/attentionBloggers",
+      "module": "bloggerAttention",
+      "literal_fragments": [
+        "/api/bloggerAttention/attentionBloggers?page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/MineAttentionActivity.smali",
+          "line": 571,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/bloggerAttention/fans",
+      "module": "bloggerAttention",
+      "literal_fragments": [
+        "/api/bloggerAttention/fans?page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/MyFansActivity.smali",
+          "line": 571,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/business/cooperation/list",
+      "module": "business",
+      "literal_fragments": [
+        "/api/business/cooperation/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/TeamworkActivity.smali",
+          "line": 74,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatMessage/list",
+      "module": "chatMessage",
+      "literal_fragments": [
+        "/api/chatMessage/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 775,
+          "method": "public final C()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatMessage/send",
+      "module": "chatMessage",
+      "literal_fragments": [
+        "/api/chatMessage/send"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/p3/e.smali",
+          "line": 1674,
+          "method": "public final onChanged(Ljava/lang/Object;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali1/androidx/activity/result/a.smali",
+          "line": 270,
+          "method": "public final a(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/ann/List",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/ann/List"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 1247,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/create",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/create"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/CreateChatActivity$a.smali",
+          "line": 122,
+          "method": "public final onChanged(Ljava/lang/Object;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/disband",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/disband"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 167,
+          "method": "public static A(Lcom/grass/cstore/ui/chatrooms/GroupChatMessageActivity;I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/exit",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/exit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 135,
+          "method": "public static A(Lcom/grass/cstore/ui/chatrooms/GroupChatMessageActivity;I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/getGold",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/getGold"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/CreateChatActivity.smali",
+          "line": 304,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/hotList",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/hotList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/PopularChatroomsFragment.smali",
+          "line": 225,
+          "method": "public final onResume()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/isJoin",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/isJoin"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 1338,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/join",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/join"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/GroupChatMessageActivity.smali",
+          "line": 192,
+          "method": "public static A(Lcom/grass/cstore/ui/chatrooms/GroupChatMessageActivity;I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/chatRoom/list",
+      "module": "chatRoom",
+      "literal_fragments": [
+        "/api/chatRoom/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/chatrooms/ChatListFragment.smali",
+          "line": 517,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/chapterInfo",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/chapterInfo?chapterId="
+      ],
+      "query_parameter_candidates": [
+        "chapterId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/x.smali",
+          "line": 64,
+          "method": "public final a(Lcom/grass/cstore/ui/comic/i0;Lg6/l;Lg6/a;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/findList",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/findList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicCategoryFragment.smali",
+          "line": 457,
+          "method": "public final r(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/getBrowseRecord",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/getBrowseRecord?page="
+      ],
+      "query_parameter_candidates": [
+        "page"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 1740,
+          "method": "public final g(Lcom/grass/cstore/ui/comicshelf/ComicShelfTab;IZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/getRec",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/getRec?random=true&page=1&pageSize=20"
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "random"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali",
+          "line": 779,
+          "method": "public final h()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/info",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/info?comicsId="
+      ],
+      "query_parameter_candidates": [
+        "comicsId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicReaderViewModel.smali",
+          "line": 315,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali",
+          "line": 206,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/base/tran/pur/comics",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/base/tran/pur/comics"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicReaderViewModel.smali",
+          "line": 1025,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/book/list",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/book/list?page="
+      ],
+      "query_parameter_candidates": [
+        "page"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 1793,
+          "method": "public final g(Lcom/grass/cstore/ui/comicshelf/ComicShelfTab;IZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/book/submit",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/book/submit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 1296,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali",
+          "line": 715,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/comment/comment/saveLike",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/comment/comment/saveLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 334,
+          "method": "public static c(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/comment/comment/unLike",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/comment/comment/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 489,
+          "method": "public static d(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/comment/commentList",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/comment/commentList?pageSize=30&comicsId="
+      ],
+      "query_parameter_candidates": [
+        "comicsId",
+        "page",
+        "pageSize",
+        "parentId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1382,
+          "method": "public final u(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/comment/saveComment",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/comment/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/a.smali",
+          "line": 909,
+          "method": "public final a(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 874,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/like/list",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/like/list?page="
+      ],
+      "query_parameter_candidates": [
+        "page"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 1687,
+          "method": "public final g(Lcom/grass/cstore/ui/comicshelf/ComicShelfTab;IZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/like/submit",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/like/submit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 949,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicDetailViewModel.smali",
+          "line": 403,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/other/classList",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/other/classList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/g0.smali",
+          "line": 207,
+          "method": "public final b(Lg6/a;Lg6/l;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/purchased/list",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/purchased/list?page="
+      ],
+      "query_parameter_candidates": [
+        "page"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comicshelf/ComicShelfViewModel.smali",
+          "line": 1621,
+          "method": "public final g(Lcom/grass/cstore/ui/comicshelf/ComicShelfTab;IZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/station/banner",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/station/banner"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali",
+          "line": 474,
+          "method": "public final g(Z)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/station/getComicsStations",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/station/getComicsStations?channelId=0"
+      ],
+      "query_parameter_candidates": [
+        "channelId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicChannelViewModel.smali",
+          "line": 606,
+          "method": "public final g(Z)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/comics/station/getStationComicsMore",
+      "module": "comics",
+      "literal_fragments": [
+        "/api/comics/station/getStationComicsMore?orderType=2&page="
+      ],
+      "query_parameter_candidates": [
+        "orderType",
+        "page",
+        "pageSize",
+        "stationId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/ComicStationMoreActivity.smali",
+          "line": 460,
+          "method": "public final z(I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/comment/saveLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/comment/saveLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 24,
+          "method": "public static a(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/comment/unLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/comment/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 179,
+          "method": "public static b(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/commentList",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/commentList?pageSize=30&dynamicId="
+      ],
+      "query_parameter_candidates": [
+        "dynamicId",
+        "page",
+        "pageSize",
+        "parentId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1270,
+          "method": "public final s(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/dynamicInfo",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/dynamicInfo"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/PostDetailActivity.smali",
+          "line": 1501,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/getTopics",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/getTopics"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali",
+          "line": 810,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali",
+          "line": 579,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/hotPosts",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/hotPosts"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali",
+          "line": 2298,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/like",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/like"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 911,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/androidx/activity/result/b.smali",
+          "line": 394,
+          "method": "public final b(ILandroid/view/View;Lcom/grass/cstore/bean/PostBean;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/dialog/a.smali",
+          "line": 1147,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/list",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali",
+          "line": 2348,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/person/likelist",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/person/likelist"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali",
+          "line": 2096,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/home/MineFragment.smali",
+          "line": 3610,
+          "method": "public final onResume()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/person/list",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/person/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1606,
+          "method": "public final y()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/release",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/release"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1132,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/community/ReleaseTopicActivity.smali",
+          "line": 100,
+          "method": "public final A(Lcom/grass/cstore/bean/ReleasePostBean;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/saveComment",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 810,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/CommentModel.smali",
+          "line": 210,
+          "method": "public final d(IILjava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/CommentModel.smali",
+          "line": 391,
+          "method": "public final e(IIILjava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/unLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 693,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/androidx/activity/result/b.smali",
+          "line": 369,
+          "method": "public final b(ILandroid/view/View;Lcom/grass/cstore/bean/PostBean;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/dialog/a.smali",
+          "line": 1122,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/dynamic/userFavorite",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/dynamic/userFavorite"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1004,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali",
+          "line": 635,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/push/comment/saveLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/push/comment/saveLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/a.smali",
+          "line": 225,
+          "method": "public final a(Lcom/like/LikeButton;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/push/comment/unLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/push/comment/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/a.smali",
+          "line": 583,
+          "method": "public final b(Lcom/like/LikeButton;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/push/commentList",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/push/commentList?pageSize=30&pushId="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "parentId",
+        "pushId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1438,
+          "method": "public final v(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/push/saveComment",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/push/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/a.smali",
+          "line": 556,
+          "method": "public final a(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 858,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/seek/comment/saveLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/seek/comment/saveLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 644,
+          "method": "public static e(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/seek/comment/unLike",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/seek/comment/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 799,
+          "method": "public static f(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/seek/commentList",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/seek/commentList?pageSize=30&seekId="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "parentId",
+        "seekId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1494,
+          "method": "public final w(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/community/seek/saveComment",
+      "module": "community",
+      "literal_fragments": [
+        "/api/community/seek/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/a.smali",
+          "line": 195,
+          "method": "public final a(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 842,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/coterieListByCoterId",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/coterieListByCoterId"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/CommunityPostFragment.smali",
+          "line": 2265,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/hotRankList",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/hotRankList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/MainActivity.smali",
+          "line": 2718,
+          "method": "public final onResume()V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/join",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/join"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/adapter/a.smali",
+          "line": 1290,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/list",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 82,
+          "method": "public final B()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/quit",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/quit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/adapter/a.smali",
+          "line": 1129,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/coterie/search",
+      "module": "coterie",
+      "literal_fragments": [
+        "/api/coterie/search"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/dialog/TopicDialog.smali",
+          "line": 570,
+          "method": "private refreshData(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/customer/new/sign",
+      "module": "customer",
+      "literal_fragments": [
+        "/api/customer/new/sign"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/OnlineServiceActivity.smali",
+          "line": 313,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/dataReport/batch",
+      "module": "dataReport",
+      "literal_fragments": [
+        "/api/dataReport/batch"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidLib/eventreporter/c.smali",
+          "line": 2172,
+          "method": "public static final f(Landroid/app/Application;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/app/Activity;Ljava/lang/String;Lcom/androidLib/eventreporter/config/ReportMode;Ljava/util/Map;)V",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/domain/generateDomainNum",
+      "module": "domain",
+      "literal_fragments": [
+        "/api/domain/generateDomainNum"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/viewmodel/ChooseLineModel$generateDomainNum$1.smali",
+          "line": 180,
+          "method": "public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/eventTracking/batchReport.json",
+      "module": "eventTracking",
+      "literal_fragments": [
+        "/api/eventTracking/batchReport.json",
+        "/api/eventTracking/batchReport.json?appId="
+      ],
+      "query_parameter_candidates": [
+        "appId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/a/b.smali",
+          "line": 3883,
+          "method": "public static k0(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/a/b.smali",
+          "line": 3899,
+          "method": "public static k0(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/base/chapterInfo",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/base/chapterInfo?fictionId="
+      ],
+      "query_parameter_candidates": [
+        "chapterId",
+        "fictionId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali",
+          "line": 1507,
+          "method": "public final h(IIZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/base/findList",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/base/findList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali3/kotlin/reflect/p.smali",
+          "line": 3578,
+          "method": "public B0(IIIILg6/l;Lg6/a;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/base/info",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/base/info?fictionId="
+      ],
+      "query_parameter_candidates": [
+        "fictionId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali",
+          "line": 198,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali",
+          "line": 176,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/book/list",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/book/list?page="
+      ],
+      "query_parameter_candidates": [
+        "page"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali",
+          "line": 1998,
+          "method": "public final h(IZZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/book/submit",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/book/submit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali",
+          "line": 1198,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali",
+          "line": 770,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/buy/list",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/buy/list?lastId="
+      ],
+      "query_parameter_candidates": [
+        "lastId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali",
+          "line": 2167,
+          "method": "public final h(IZZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/buy/submit",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/buy/submit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelReaderViewModel.smali",
+          "line": 727,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/like/list",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/like/list?lastId="
+      ],
+      "query_parameter_candidates": [
+        "lastId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali",
+          "line": 2336,
+          "method": "public final h(IZZ)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/like/submit",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/like/submit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelShelfViewModel.smali",
+          "line": 1496,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelDetailViewModel.smali",
+          "line": 462,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/other/classList",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/other/classList?fictionType=1"
+      ],
+      "query_parameter_candidates": [
+        "fictionType"
+      ],
+      "sources": [
+        {
+          "file": "smali3/kotlin/reflect/p.smali",
+          "line": 3465,
+          "method": "public A0(Lg6/a;Lg6/l;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/station/banner",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/station/banner"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali",
+          "line": 801,
+          "method": "public final g(Z)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/station/changeStationFiction",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/station/changeStationFiction?stationId="
+      ],
+      "query_parameter_candidates": [
+        "lastId",
+        "pageSize",
+        "stationId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali",
+          "line": 356,
+          "method": "public final c(Lm3/c;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/station/getFictionStation",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/station/getFictionStation"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelChannelViewModel.smali",
+          "line": 933,
+          "method": "public final g(Z)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/fiction/station/getStationFictionMore",
+      "module": "fiction",
+      "literal_fragments": [
+        "/api/fiction/station/getStationFictionMore?stationId="
+      ],
+      "query_parameter_candidates": [
+        "lastId",
+        "pageSize",
+        "stationId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/novel/NovelStationMoreActivity.smali",
+          "line": 546,
+          "method": "public final z(Z)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/classify/list",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/classify/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonFragment.smali",
+          "line": 156,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/commentList",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/commentList?pageSize=30&gossipId="
+      ],
+      "query_parameter_candidates": [
+        "gossipId",
+        "page",
+        "pageSize",
+        "parentId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1326,
+          "method": "public final t(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/favorite",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/favorite"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 988,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/a0/c.smali",
+          "line": 740,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/gossipInfo",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/gossipInfo"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali",
+          "line": 2477,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/list",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonChildFragment.smali",
+          "line": 550,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/saveComment",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 826,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/CommentModel.smali",
+          "line": 589,
+          "method": "public final f(IILjava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/comment/CommentModel.smali",
+          "line": 770,
+          "method": "public final g(IIILjava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/gossip/unFavorite",
+      "module": "gossip",
+      "literal_fragments": [
+        "/api/gossip/unFavorite"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 709,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/a0/c.smali",
+          "line": 715,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/hot/search/popularComic",
+      "module": "hot",
+      "literal_fragments": [
+        "/api/hot/search/popularComic?page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/comic/g0.smali",
+          "line": 325,
+          "method": "public final c(IILg6/l;Lg6/a;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/information/user/notice",
+      "module": "information",
+      "literal_fragments": [
+        "/api/information/user/notice",
+        "/api/information/user/notice?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "informationType",
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 297,
+          "method": "public final G(II)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/model/MessageViewModel.smali",
+          "line": 97,
+          "method": "public final a(I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/live/auth/material",
+      "module": "live",
+      "literal_fragments": [
+        "/api/live/auth/material"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/k3/a.smali",
+          "line": 390,
+          "method": "public static b(Landroid/content/Context;Lk3/a$a;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/m3u8/decode/authPath",
+      "module": "m3u8",
+      "literal_fragments": [
+        "/api/m3u8/decode/authPath?auth_key="
+      ],
+      "query_parameter_candidates": [
+        "auth_key",
+        "hevc",
+        "path"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 874,
+          "method": "public final m(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/m3u8/decode/by/id",
+      "module": "m3u8",
+      "literal_fragments": [
+        "/api/m3u8/decode/by/id?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1643,
+          "method": "public final z(I)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/m3u8/enc/key",
+      "module": "m3u8",
+      "literal_fragments": [
+        "/api/m3u8/enc/key"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/lv/downloadvideo/M3U8DownloadTask.smali",
+          "line": 177,
+          "method": "public constructor <init>()V",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/m3u8/player/referer",
+      "module": "m3u8",
+      "literal_fragments": [
+        "/api/m3u8/player/referer"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 3540,
+          "method": "public final v()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测返回媒体来源配置",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/meet/user/dtl",
+      "module": "meet",
+      "literal_fragments": [
+        "/api/meet/user/dtl?meetUserId="
+      ],
+      "query_parameter_candidates": [
+        "meetUserId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/HookUpDetailActivity.smali",
+          "line": 505,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/meet/user/list",
+      "module": "meet",
+      "literal_fragments": [
+        "/api/meet/user/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/HookUpFragment.smali",
+          "line": 820,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/meet/user/unlock",
+      "module": "meet",
+      "literal_fragments": [
+        "/api/meet/user/unlock"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1112,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/news/customer/sign/tourists",
+      "module": "news",
+      "literal_fragments": [
+        "/api/news/customer/sign/tourists"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/OnlineServiceChannelActivity.smali",
+          "line": 364,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/news/sourceHtml",
+      "module": "news",
+      "literal_fragments": [
+        "/api/news/sourceHtml?source=-3",
+        "/api/news/sourceHtml?source=-5"
+      ],
+      "query_parameter_candidates": [
+        "source"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/CommonQuestionActivity.smali",
+          "line": 318,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/ShareHlActivity.smali",
+          "line": 212,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/portray/getFreePicture",
+      "module": "portray",
+      "literal_fragments": [
+        "/api/portray/getFreePicture?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/entertainment/PhotoMoreActivity.smali",
+          "line": 571,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/portray/getFreeSix",
+      "module": "portray",
+      "literal_fragments": [
+        "/api/portray/getFreeSix"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/entertainment/PhotoFragment.smali",
+          "line": 699,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/portray/getPictureDetailById",
+      "module": "portray",
+      "literal_fragments": [
+        "/api/portray/getPictureDetailById?portrayPicId="
+      ],
+      "query_parameter_candidates": [
+        "portrayPicId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/entertainment/PhotoDetailsActivity.smali",
+          "line": 235,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/portray/getPictureList",
+      "module": "portray",
+      "literal_fragments": [
+        "/api/portray/getPictureList?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/entertainment/PhotoFragment.smali",
+          "line": 918,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/pur/video/down",
+      "module": "pur",
+      "literal_fragments": [
+        "/api/pur/video/down"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1048,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 54,
+          "method": "public final A()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/rech/list",
+      "module": "rech",
+      "literal_fragments": [
+        "/api/rech/list?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "rechType"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/BuyHistoryActivity.smali",
+          "line": 636,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/rech/sumbit",
+      "module": "rech",
+      "literal_fragments": [
+        "/api/rech/sumbit"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1024,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/model/VipCenterViewModel.smali",
+          "line": 206,
+          "method": "public final c(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/region/regionList",
+      "module": "region",
+      "literal_fragments": [
+        "/api/region/regionList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/viewmodel/CitySelectModel.smali",
+          "line": 51,
+          "method": "public final a()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/search/guessSearch",
+      "module": "search",
+      "literal_fragments": [
+        "/api/search/guessSearch"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/search/SearchOtherActivity.smali",
+          "line": 654,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/search/hotSearchRank",
+      "module": "search",
+      "literal_fragments": [
+        "/api/search/hotSearchRank"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/search/SearchOtherActivity.smali",
+          "line": 563,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/search/hotSearchRankMore",
+      "module": "search",
+      "literal_fragments": [
+        "/api/search/hotSearchRankMore"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/search/SearchRankActivity.smali",
+          "line": 376,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/search/keyWord",
+      "module": "search",
+      "literal_fragments": [
+        "/api/search/keyWord",
+        "/api/search/keyWord?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "loadType",
+        "page",
+        "pageSize",
+        "searchType",
+        "searchWord",
+        "shortDrama"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 746,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1047,
+          "method": "public final p(IIILjava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1117,
+          "method": "public final q(IILjava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1173,
+          "method": "public final r(ILjava/lang/String;ILjava/lang/Boolean;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sports/live/play",
+      "module": "sports",
+      "literal_fragments": [
+        "/api/sports/live/play"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/mh/ui/live/b.smali",
+          "line": 187,
+          "method": "public static b(Landroidx/fragment/app/FragmentActivity;Lcom/androidx/lv/base/bean/Live;Landroidx/camera/core/impl/i;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sports/live/search",
+      "module": "sports",
+      "literal_fragments": [
+        "/api/sports/live/search"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/mh/ui/live/FootBallActivity.smali",
+          "line": 126,
+          "method": "public final A(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/home/MineFragment.smali",
+          "line": 3022,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/ann",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/ann"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/model/VersionUpdateModel.smali",
+          "line": 647,
+          "method": "public final e()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/SquareFragment.smali",
+          "line": 1127,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/check/version/",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/check/version/"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/model/VersionUpdateModel.smali",
+          "line": 336,
+          "method": "public final b()V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [
+        "动态路径前缀；后续片段需查看原方法，不能当作完整 URL"
+      ],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/get/city",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/get/city"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 3383,
+          "method": "public final u(Lcom/androidx/lv/base/bean/UserInfo;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/get/downloadNum",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/get/downloadNum"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 792,
+          "method": "public final k()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/getDynamicDomain",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/getDynamicDomain"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/welfare/WelfareFragment.smali",
+          "line": 226,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/home/change/HomeFragment.smali",
+          "line": 492,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/getMenuSwitch",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/getMenuSwitch"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 2312,
+          "method": "public final u(Lcom/androidx/lv/base/bean/UserInfo;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/getRecentAddress",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/getRecentAddress"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali",
+          "line": 1109,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali",
+          "line": 337,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/group/list",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/group/list",
+        "/api/sys/group/list?type="
+      ],
+      "query_parameter_candidates": [
+        "type"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/AddGroupActivity.smali",
+          "line": 208,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/EatMelonPhotoTextActivity.smali",
+          "line": 1200,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali",
+          "line": 424,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/groupAndDomain",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/groupAndDomain"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/fragment/EatMelonFragment.smali",
+          "line": 247,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/live",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/live"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/p3/o.smali",
+          "line": 32,
+          "method": "public final apply(Ljava/lang/Object;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/viewmodel/ChooseLineModel$checkLineStatus$3$1.smali",
+          "line": 213,
+          "method": "public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测 HTTP 200；线路探活",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/sys/look/report",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/look/report"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/androidx/camera/core/z.smali",
+          "line": 676,
+          "method": "public final run()V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/player/BrushPostVideoPlayer.smali",
+          "line": 169,
+          "method": "public final a(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/partner/click/report",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/partner/click/report"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/dialog/j.smali",
+          "line": 122,
+          "method": "public final onItemClick(Landroid/view/View;I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/partner/list",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/partner/list?stationId="
+      ],
+      "query_parameter_candidates": [
+        "stationId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/HomeOtherFragment01.smali",
+          "line": 455,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/sdk-config",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/sdk-config"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidLib/eventreporter/c.smali",
+          "line": 4418,
+          "method": "public static final h(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/sys/siteDomain",
+      "module": "sys",
+      "literal_fragments": [
+        "/api/sys/siteDomain"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/eatmelon/HlEntranceActivity.smali",
+          "line": 246,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/tran/view/list",
+      "module": "tran",
+      "literal_fragments": [
+        "/api/tran/view/list?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "currencyType",
+        "page",
+        "pageSize",
+        "rechType"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/BuyHistoryActivity.smali",
+          "line": 575,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/acc/list",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/acc/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 250,
+          "method": "public final E()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/account/login",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/account/login"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/LoginActivity$d.smali",
+          "line": 236,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/base/info",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/base/info"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 278,
+          "method": "public final F()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/meet/userUnLockList",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/meet/userUnLockList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/community/fragment/HookUpFragment.smali",
+          "line": 794,
+          "method": "public final s()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/modify/info",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/modify/info"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/model/EditUserModel.smali",
+          "line": 120,
+          "method": "public final b(Lcom/grass/cstore/bean/EditInfoReq;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/register",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/register"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/LoginActivity$c.smali",
+          "line": 248,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/shared/link",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/shared/link",
+        "/api/user/shared/link?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 770,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 127,
+          "method": "public final C(I)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 162,
+          "method": "public final C(I)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/dialog/IdentifyCardDialog2.smali",
+          "line": 231,
+          "method": "public getShareLink()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/traveler/scan",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/traveler/scan"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/AccountCredentialsActivity.smali",
+          "line": 481,
+          "method": "public static z(Lcom/grass/cstore/ui/mine/AccountCredentialsActivity;Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/user/traveler/{seed}/login",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/traveler/"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 203,
+          "method": "public final D(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [
+        "由 seed 与 /login 拼接"
+      ],
+      "http_method": "POST",
+      "verification": "实测游客会话建立成功",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/user/vip/card/list",
+      "module": "user",
+      "literal_fragments": [
+        "/api/user/vip/card/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/model/VipCenterViewModel.smali",
+          "line": 104,
+          "method": "public final b()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1",
+      "module": "v1",
+      "literal_fragments": [
+        "/user/api/v1"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/zb/live/core/runtime/e.smali",
+          "line": 257,
+          "method": "public final a(Ljava/lang/String;J)Lcom/zb/live/core/runtime/f;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/zb/live/core/auth/AuthManager$userClient$3$1.smali",
+          "line": 107,
+          "method": "public final invoke()Lcom/zb/live/core/network/d;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/zb/live/core/auth/AuthManager$userClient$1.smali",
+          "line": 102,
+          "method": "public final invoke()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/auth/code/login",
+      "module": "v1",
+      "literal_fragments": [
+        "/user/api/v1/auth/code/login"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/zb/live/core/auth/AuthManager.smali",
+          "line": 2377,
+          "method": "public final d(Lb7/b;Lcom/zb/live/core/runtime/g;Lkotlin/coroutines/c;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/client/domains",
+      "module": "v1",
+      "literal_fragments": [
+        "/user/api/v1/client/domains"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/zb/live/core/client/DomainDiscovery.smali",
+          "line": 1252,
+          "method": "public final d(Ljava/lang/String;JJLkotlin/coroutines/c;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/discover/feed",
+      "module": "v1",
+      "literal_fragments": [
+        "/room/api/v1/discover/feed"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/flurry/sdk/q0.smali",
+          "line": 8454,
+          "method": "public static z0(I)Lcom/zb/live/sdk/feed/k;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/follow/recommend",
+      "module": "v1",
+      "literal_fragments": [
+        "/room/api/v1/follow/recommend"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/flurry/sdk/q0.smali",
+          "line": 3080,
+          "method": "public static A0(I)Lcom/zb/live/sdk/feed/k;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/following",
+      "module": "v1",
+      "literal_fragments": [
+        "/room/api/v1/following"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/flurry/sdk/q0.smali",
+          "line": 3541,
+          "method": "public static B0(I)Lcom/zb/live/sdk/feed/k;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/im/token",
+      "module": "v1",
+      "literal_fragments": [
+        "/message/api/v1/im/token"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/zb/live/core/auth/AuthManager.smali",
+          "line": 1306,
+          "method": "public final b(Lkotlin/coroutines/c;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/live/backpack/use",
+      "module": "v1",
+      "literal_fragments": [
+        "/activity/api/v1/live/backpack/use"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/a/b.smali",
+          "line": 4550,
+          "method": "public static final t0(Ljava/lang/String;Ljava/lang/String;Lb7/b;)Lb7/b;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/recommend",
+      "module": "v1",
+      "literal_fragments": [
+        "/room/api/v1/recommend"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/flurry/sdk/q0.smali",
+          "line": 4231,
+          "method": "public static C0(ILjava/lang/String;)Lcom/zb/live/sdk/feed/k;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/rooms/",
+      "module": "v1",
+      "literal_fragments": [
+        "/room/api/v1/rooms/"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/flurry/sdk/q0.smali",
+          "line": 4721,
+          "method": "public static D0(Ljava/lang/String;)Ljava/lang/Boolean;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/zb/live/sdk/container/LiveRoomCoordinator.smali",
+          "line": 1402,
+          "method": "public static final b(Lcom/zb/live/sdk/container/LiveRoomCoordinator;Lcom/zb/live/sdk/feed/i;)Lcom/zb/live/sdk/container/d;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [
+        "动态路径前缀；后续片段需查看原方法，不能当作完整 URL"
+      ],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/track/batch",
+      "module": "v1",
+      "literal_fragments": [
+        " -> /api/v1/track/batch",
+        "/api/v1/track/batch",
+        "token empty, delay /api/v1/track/batch"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/track/core/EventUploader.smali",
+          "line": 943,
+          "method": "private final doPost(Ljava/lang/String;Ljava/lang/String;I)Z",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/track/core/EventUploader.smali",
+          "line": 2462,
+          "method": "public send(Ljava/util/List;)Z",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/track/Tracker.smali",
+          "line": 510,
+          "method": "public static final reportQualityAction(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v1/wallet/balance",
+      "module": "v1",
+      "literal_fragments": [
+        "/wallet/api/v1/wallet/balance"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/zb/live/core/auth/AuthManager.smali",
+          "line": 1999,
+          "method": "public final c(Lkotlin/coroutines/c;)Ljava/lang/Object;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/v2/m3u8/play",
+      "module": "v2",
+      "literal_fragments": [
+        "/api/v2/m3u8/play"
+      ],
+      "query_parameter_candidates": [
+        "nonce",
+        "token",
+        "ts"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/utils/m.smali",
+          "line": 603,
+          "method": "public static a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测 M3U8 HTTP 200，媒体样本读取成功；新安卓 App 用户反馈可正常播放",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/v2/m3u8/play/signKey",
+      "module": "v2",
+      "literal_fragments": [
+        "/api/v2/m3u8/play/signKey"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/utils/n.smali",
+          "line": 889,
+          "method": "public static h(Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测取得正常游客播放密钥",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/v2/m3u8/play/time",
+      "module": "v2",
+      "literal_fragments": [
+        "/api/v2/m3u8/play/time"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/utils/n$a.smali",
+          "line": 380,
+          "method": "public final onLvSuccess(Ljava/lang/Object;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测取得播放时间同步数据",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/video/addStatisticsTimes",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/addStatisticsTimes"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 447,
+          "method": "public final a()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/addVideo",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/addVideo"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 1148,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/allCommentList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/allCommentList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/player/tiktok/a.smali",
+          "line": 236,
+          "method": "public final onLvSuccess(Ljava/lang/Object;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/can/watch",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/can/watch?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/player/BrushVideoPlayer.smali",
+          "line": 1390,
+          "method": "public final d()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/player/tiktok/TikTokPlayer.smali",
+          "line": 1187,
+          "method": "public final E()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测某条视频 canWatch=true",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/video/cancelLike",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/cancelLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 677,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/viewmodel/BloggerVideoModel.smali",
+          "line": 178,
+          "method": "public static b(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoPlayActivity.smali",
+          "line": 6348,
+          "method": "public onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/cancelVideoFavorite",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/cancelVideoFavorite"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 661,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/cdn/cdnList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/cdn/cdnList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/utils/CdnLineLoader.smali",
+          "line": 91,
+          "method": "public static a(Lcom/grass/cstore/utils/CdnLineLoader$a;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/cdn/refresh",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/cdn/refresh"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/utils/o0.smali",
+          "line": 606,
+          "method": "public final a(ILjava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/cdn/reportError",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/cdn/reportError"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/utils/o0.smali",
+          "line": 95,
+          "method": "public static d(ILjava/lang/String;Ljava/lang/String;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/classifyList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/classifyList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoFragment.smali",
+          "line": 102,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/comment/saveLike",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/comment/saveLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 954,
+          "method": "public static g(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/comment/unLike",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/comment/unLike"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/s3/d.smali",
+          "line": 1109,
+          "method": "public static h(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/commentList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/commentList?pageSize=30&videoId="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "parentId",
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 1550,
+          "method": "public final x(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/favoriteVideo",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/favoriteVideo"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 972,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/getByPeriod",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getByPeriod"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortVideoMoreActivity.smali",
+          "line": 222,
+          "method": "public final A()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/getHotRankVideo",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getHotRankVideo?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "type"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ChannelMoreFragment.smali",
+          "line": 485,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/getShortVideoById",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getShortVideoById?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortVideoOneActivity.smali",
+          "line": 2292,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/MyCommentActivity.smali",
+          "line": 399,
+          "method": "public final onItemClick(Landroid/view/View;I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "静态确认短视频详情 GET；未独立实测",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/video/getVideoById",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getVideoById?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 409,
+          "method": "public final H(I)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/getVideoList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getVideoList?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "classifyId",
+        "page",
+        "pageSize",
+        "sortType"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 736,
+          "method": "public final j(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/getZoneListByClassifyId",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/getZoneListByClassifyId?classifyId="
+      ],
+      "query_parameter_candidates": [
+        "classifyId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoChildFragment.smali",
+          "line": 701,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/guessLike",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/guessLike?videoId="
+      ],
+      "query_parameter_candidates": [
+        "videoId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoPlayerModel.smali",
+          "line": 164,
+          "method": "public final b(I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/like",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/like"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 895,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/viewmodel/BloggerVideoModel.smali",
+          "line": 477,
+          "method": "public final d(I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoPlayActivity.smali",
+          "line": 6551,
+          "method": "public onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "GET",
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET",
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "GET / POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/likeList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/likeList?pageSize=21&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "videoMark"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 833,
+          "method": "public final l(I)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/mine/fragment/MineLikeVideoFragment.smali",
+          "line": 788,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/list",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/list?pageSize=15&page="
+      ],
+      "query_parameter_candidates": [
+        "cityName",
+        "loadType",
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortVideoHotFragment.smali",
+          "line": 3906,
+          "method": "public final u()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortFindListFragment.smali",
+          "line": 434,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测 loadType=3 返回 15 项；loadType=1 缺少城市时返回400",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/video/queryPersonVideoByType",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/queryPersonVideoByType?pageSize=20&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "userId",
+        "videoMark"
+      ],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 963,
+          "method": "public final n(III)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/queryVideoByTag",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/queryVideoByTag?pageSize=21&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "tagTitle"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoTagActivity.smali",
+          "line": 731,
+          "method": "public final z()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/queryVideoByZone",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/queryVideoByZone?pageSize=30&page="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "sortType",
+        "zoneId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ZoneVideoChildFragment.smali",
+          "line": 462,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/saveComment",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/saveComment"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali1/com/androidx/lv/base/http/callback/a.smali",
+          "line": 794,
+          "method": "private qualityActionType(Ljava/lang/String;)Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        },
+        {
+          "file": "smali1/com/androidx/lv/base/http/a.smali",
+          "line": 531,
+          "method": "public final d()Ljava/lang/String;",
+          "request_methods_in_enclosing_method": []
+        }
+      ],
+      "method_evidence": [],
+      "notes": [],
+      "http_method": "待追踪",
+      "method_confidence": "URL helper 或未找到直接请求；不猜测 HTTP 方法",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/shortClassifyList",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/shortClassifyList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortFindMainFragment.smali",
+          "line": 265,
+          "method": "public final o()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "verification": "实测返回 6 项分类",
+      "method_confidence": "known call chain"
+    },
+    {
+      "path": "/api/video/station/list",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/station/list?classifyId="
+      ],
+      "query_parameter_candidates": [
+        "classifyId",
+        "page",
+        "pageSize"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoRecommendFragment.smali",
+          "line": 492,
+          "method": "public final r()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/video/station/queryVideoMore",
+      "module": "video",
+      "literal_fragments": [
+        "/api/video/station/queryVideoMore?stationId="
+      ],
+      "query_parameter_candidates": [
+        "page",
+        "pageSize",
+        "stationId"
+      ],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/VideoStationMoreActivity.smali",
+          "line": 407,
+          "method": "public final loadData()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/checkinList",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/checkinList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/z3/b.smali",
+          "line": 1123,
+          "method": "public final e(Lz3/x;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        },
+        {
+          "file": "smali2/z3/h.smali",
+          "line": 169,
+          "method": "public final onLvSuccess(Ljava/lang/Object;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/doCheckin",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/doCheckin"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/reader/a.smali",
+          "line": 463,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/exchange",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/exchange"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/c4/t.smali",
+          "line": 125,
+          "method": "public final onClick(Landroid/content/DialogInterface;I)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/exchangeRecordPage",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/exchangeRecordPage"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/welfare/ExchangeRecordActivity.smali",
+          "line": 908,
+          "method": "public final z(I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/pointRecordPage",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/pointRecordPage"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/home/welfare/PointRecordActivity.smali",
+          "line": 363,
+          "method": "public final z(I)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/prizeList",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/prizeList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/SignActivity.smali",
+          "line": 139,
+          "method": "public final B()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/receiveReward",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/receiveReward"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/z3/m.smali",
+          "line": 211,
+          "method": "public final onClick(Landroid/view/View;)V",
+          "request_methods_in_enclosing_method": [
+            "POST"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "POST"
+      ],
+      "notes": [],
+      "http_method": "POST",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/welfare/taskList",
+      "module": "welfare",
+      "literal_fragments": [
+        "/api/welfare/taskList"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/SignActivity.smali",
+          "line": 262,
+          "method": "public final C()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/xbjc/getJumpLink",
+      "module": "xbjc",
+      "literal_fragments": [
+        "/api/xbjc/getJumpLink"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/SplashActivity.smali",
+          "line": 2688,
+          "method": "public final u(Lcom/androidx/lv/base/bean/UserInfo;)V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    },
+    {
+      "path": "/api/yearWeekRange/list",
+      "module": "yearWeekRange",
+      "literal_fragments": [
+        "/api/yearWeekRange/list"
+      ],
+      "query_parameter_candidates": [],
+      "sources": [
+        {
+          "file": "smali2/com/grass/cstore/ui/video/ShortVideoMoreActivity.smali",
+          "line": 725,
+          "method": "public final initView()V",
+          "request_methods_in_enclosing_method": [
+            "GET"
+          ]
+        }
+      ],
+      "method_evidence": [
+        "GET"
+      ],
+      "notes": [],
+      "http_method": "GET",
+      "method_confidence": "候选：包含 URL 的整个方法内发现的请求；混淆/分支可能造成歧义",
+      "verification": "仅静态发现，未实测"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Android / Gradle generated files and local machine configuration
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+
+# Signing keys and private configuration
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+
+# Runtime data and packaged artifacts
+*.log
+*.apk
+*.aab
+.DS_Store

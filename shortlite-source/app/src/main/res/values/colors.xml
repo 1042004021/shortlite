@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#16202A</color>
+    <color name="ink_dim">#6B7A89</color>
+    <color name="ink_faint">#9AA8B5</color>
+    <color name="line">#E6ECF2</color>
+    <color name="primary">#12B886</color>
+    <color name="primary_dark">#0CA678</color>
+    <color name="primary_soft">#E5FAF3</color>
+    <color name="danger">#E5484D</color>
+    <color name="danger_soft">#FDECEC</color>
+    <color name="player_bg">#05070A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="scrim_60">#99000000</color>
+    <color name="scrim_40">#66000000</color>
+    <color name="chip_stroke">#DCE4EC</color>
+    <color name="skeleton">#E9EEF4</color>
+    <color name="skeleton_hi">#F7FAFC</color>
+</resources>
